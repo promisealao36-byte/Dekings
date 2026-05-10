@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dekings Gadgets — Premium Tech, Ondo</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Home.css" />
+  </head>
+  <body>
+    <section class="home">
+      <div id="loader">
+        <div id="loader-logo">
+          DE<span style="color: #8b5cf6">KINGS</span> GADGETS
+        </div>
+
+        <div class="cube-scene">
+          <div class="cube">
+            <div class="cube-face front">✦</div>
+            <div class="cube-face back">◈</div>
+            <div class="cube-face right">⬡</div>
+            <div class="cube-face left">◉</div>
+            <div class="cube-face top">▲</div>
+            <div class="cube-face bottom">●</div>
+          </div>
+        </div>
+      </div>
+      <!-- Custom cursor -->
+      <div id="cursor"></div>
+      <div id="cursor-ring"></div>
+
+      <!-- ── NAVBAR ────────────────────────────── -->
+      <nav>
+        <div class="logo-effects" style="display: flex">
+          <a class="nav-logo" href="#home">DE<span>KINGS</span></a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="product.html">Products</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="nav-cart" href="cart.html">Cart — 0</a>
+          <button
+            class="hamburger"
+            id="hamburger"
+            onclick="toggleMenu()"
+            aria-label="Menu"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile menu -->
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#home" onclick="closeMenu()">Home</a>
+        <a href="cart.html" onclick="closeMenu()">Cart</a>
+        <a href="product.html" onclick="closeMenu()">Products</a>
+        <a href="contact.html" onclick="closeMenu()">Contact Us</a>
+      </div>
+
+      <!-- ── HERO ──────────────────────────────── -->
+      <section class="hero">
+        <div class="hero-left">
+          <p class="hero-eyebrow">
+            ondo · Oja oba union Bank beside first Bank in Akure @ God's gift
+            plaza shop 16 & 17 down flower · Est. 2025
+          </p>
+          <h1 class="hero-title">
+            PREMIUM<br />GADGETS
+            <em>at your fingertips</em>
+          </h1>
+          <p class="hero-desc">
+            Dekings Gadgets — your trusted source for phones and laptops in
+            Lagos. Verified specs, unbeatable prices with HOT DEALS discounts
+            and Promos, delivered to your door.
+          </p>
+          <div class="hero-cta">
+            <a class="btn-primary" href="#products"><span>Shop Now</span></a>
+            <a class="btn-ghost" href="#about">Our Story</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <div
+                class="stat-num"
+                style="font-family: &quot;Courier New&quot;, Courier, monospace"
+              >
+                <div style="display: flex">
+                  <div class="num" data-target="60">0</div>
+                  <span>+</span>
+                </div>
+              </div>
+              <div class="stat-label">Products</div>
+            </div>
+            <div class="stat">
+              <div
+                class="stat-num"
+                style="font-family: &quot;Courier New&quot;, Courier, monospace"
+              >
+                Monday<span>-Saturday</span>
+              </div>
+              <div class="stat-label">Support</div>
+            </div>
+            <div class="stat">
+              <div style="display: flex">
+                <div
+                  class="stat-num"
+                  style="
+                    font-family: &quot;Courier New&quot;, Courier, monospace;
+                  "
+                >
+                  Discounts<span>-%</span>
+                </div>
+              </div>
+              <div class="stat-label">Discounts on some Products</div>
+            </div>
+            <div>
+              <div class="stat">
+                <div
+                  class="stat-num"
+                  style="
+                    font-family: &quot;Courier New&quot;, Courier, monospace;
+                  "
+                >
+                  <div>
+                    <div class="num" data-target="100">0</div>
+                    <span>%</span>
+                  </div>
+                </div>
+              </div>
+              <div class="stat-label">Verified</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-visual">
+            <div class="glow-orb"></div>
+
+            <!-- Main float card -->
+            <div class="float-card fc-main">
+              <img
+                class="fc-img"
+                src="https://i.pinimg.com/736x/4b/01/fa/4b01fad8f0d11e8ae29e5d7dac4d80e8.jpg"
+                alt="iPhone 17 Pro"
+                onerror="this.style.display = 'none'"
+              />
+              <div class="fc-badge">Best Seller</div>
+              <div class="fc-name">iPhone 17 Pro</div>
+              <div class="fc-price">₦1,700,000</div>
+            </div>
+
+            <!-- Top right card -->
+            <div class="float-card fc-top-right">
+              <img
+                class="fc-img-sm"
+                src="https://i.pinimg.com/1200x/b7/4f/a4/b74fa4bf86acd729116eaaa784d88f13.jpg"
+                alt="MacBook Pro M3"
+                onerror="this.style.display = 'none'"
+              />
+              <div class="fc-name">MacBook Pro M3</div>
+              <div class="fc-price">₦2,000,000</div>
+            </div>
+
+            <!-- Bottom left card -->
+            <div class="float-card fc-bottom-left">
+              <img
+                class="fc-img-sm"
+                src="https://i.pinimg.com/736x/d9/82/12/d982123a83fe7a0f6c5ca92e5ea2d814.jpg"
+                alt="Samsung S25 Ultra"
+                onerror="this.style.display = 'none'"
+              />
+              <div class="fc-name">Samsung S25 Ultra</div>
+              <div class="fc-price">₦1,100,000</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── MARQUEE ────────────────────────────── -->
+      <div class="marquee-strip">
+        <div class="marquee-track">
+          <!-- doubled for seamless loop -->
+          <div class="marquee-item">
+            <span>iPhones</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>Samsung S Series</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>MacBook Air</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>MacBook Pro</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>Dell Latitude</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>HP Elitebook</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>Tecno Camon</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>Foldables</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>iPhones</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>Samsung S Series</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>MacBook Air</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>MacBook Pro</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>Dell Latitude</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>Hp Probook</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>Dell XPS</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>Xiaomi Devices</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>HP Elitebook</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>Tecno Camon</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>Foldables</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>Samsung A Series</span>
+            <div class="marquee-dot"></div>
+          </div>
+          <div class="marquee-item">
+            <span>Tecno sparks</span>
+            <div class="marquee-dot"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── FEATURED PRODUCTS ─────────────────── -->
+      <section class="products-section" id="products">
+        <div class="products-header reveal">
+          <div>
+            <div class="section-label">Our Catalogue</div>
+            <h2 class="products-title">
+              FEATURED<br />
+              <em>selection</em>
+            </h2>
+          </div>
+          <a class="view-all" href="product.html">View All →</a>
+        </div>
+
+        <div class="product-grid">
+          <!-- Featured large card -->
+          <!-- Featured card (Card 1) -->
+          <div class="product-card featured reveal">
+            <div class="card-inner">
+              <div class="card-front">
+                <div class="card-img-wrap">
+                  <img
+                    src="https://i.pinimg.com/736x/4b/01/fa/4b01fad8f0d11e8ae29e5d7dac4d80e8.jpg"
+                    alt="iPhone 17 Pro"
+                    onerror="this.style.opacity = '0'"
+                  />
+                </div>
+                <div class="card-body">
+                  <div class="card-tag">Phone · UK Used</div>
+                  <div class="card-name">iPhone 17 Pro</div>
+                  <div class="card-condition">A19 Pro · 12GB RAM · iOS 26</div>
+                  <div class="card-footer">
+                    <div class="card-price">₦1.7M</div>
+                    <div style="display: flex">
+                      <button class="specs-btn" onclick="flipCard(this)">
+                        Specs
+                      </button>
+                      <button class="card-btn">Add to Cart</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-back">
+                <div class="card-body">
+                  <div class="card-tag">Full Specs</div>
+                  <div class="card-name">iPhone 17 Pro</div>
+                  <ul class="specs-list">
+                    <li><span>Chip</span> A19 Pro</li>
+                    <li><span>RAM</span> 12GB</li>
+                    <li><span>Storage</span> 256GB / 512GB / 1TB</li>
+                    <li><span>Display</span> 6.3" Super Retina XDR</li>
+                    <li><span>Camera</span> 48MP Triple System</li>
+                    <li><span>Battery</span> 4,685 mAh</li>
+                    <li><span>OS</span> iOS 26</li>
+                    <li><span>Condition</span> UK Used</li>
+                  </ul>
+                  <div class="card-footer">
+                    <div class="card-price">₦1.7M</div>
+                    <button class="specs-btn" onclick="flipCard(this)">
+                      ← Back
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="product-card featured reveal">
+            <div class="card-inner">
+              <div class="card-front">
+                <div class="card-img-wrap">
+                  <img
+                    src="https://i.pinimg.com/736x/d9/82/12/d982123a83fe7a0f6c5ca92e5ea2d814.jpg"
+                    alt="Samsung S25 Ultra"
+                    onerror="this.style.opacity = '0'"
+                  />
+                </div>
+                <div class="card-body">
+                  <div class="card-tag">Phone · UK Used</div>
+                  <div class="card-name">Samsung S25 Ultra</div>
+                  <div class="card-condition">Snapdragon 8 Elite · S Pen</div>
+                  <div class="card-footer">
+                    <div class="card-price">₦1.1M</div>
+                    <div style="display: flex">
+                      <button class="specs-btn" onclick="flipCard(this)">
+                        Specs
+                      </button>
+                      <button class="card-btn">Add to Cart</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-back">
+                <div class="card-body">
+                  <div class="card-tag">Full Specs</div>
+                  <div class="card-name">Samsung S25 Ultra</div>
+                  <ul class="specs-list">
+                    <li><span>Chip</span>Snapdragon 8 Elite</li>
+                    <li><span>RAM</span> 16GB</li>
+                    <li><span>Storage</span> 256GB / 512GB / 1TB</li>
+                    <li><span>Display</span> 6.8" Super Retina XDR</li>
+                    <li><span>Camera</span> 48MP Triple System</li>
+                    <li><span>Battery</span> 4,685 mAh</li>
+                    <li><span>OS</span> iOS 26</li>
+                    <li><span>Condition</span> UK Used</li>
+                  </ul>
+                  <div class="card-footer">
+                    <div class="card-price">₦1.1M</div>
+                    <button class="specs-btn" onclick="flipCard(this)">
+                      ← Back
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="product-card featured reveal">
+            <div class="card-inner">
+              <div class="card-front">
+                <div class="card-img-wrap">
+                  <img
+                    src="https://i.pinimg.com/736x/fc/a1/cd/fca1cde900f923a67741320059bd5f56.jpg"
+                    alt="MacBook Air M3"
+                    onerror="this.style.opacity = '0'"
+                  />
+                </div>
+                <div class="card-body">
+                  <div class="card-tag">Laptop · UK Used</div>
+                  <div class="card-name">MacBook Air M3</div>
+                  <div class="card-condition">Apple M3 · 8–24GB · 13.6"</div>
+                  <div class="card-footer">
+                    <div class="card-price">₦1.1M</div>
+                    <div style="display: flex">
+                      <button class="specs-btn" onclick="flipCard(this)">
+                        Specs
+                      </button>
+                      <button class="card-btn">Add to Cart</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-back">
+                <div class="card-body">
+                  <div class="card-tag">Full Specs</div>
+                  <div class="card-name">MacBook Air M3</div>
+                  <ul class="specs-list">
+                    <li><span>Chip</span>Snapdragon 8 Elite</li>
+                    <li><span>RAM</span> 16GB</li>
+                    <li><span>Storage</span> 256GB / 512GB / 1TB</li>
+                    <li><span>Display</span> 6.8" Super Retina XDR</li>
+                    <li><span>Camera</span> 48MP Triple System</li>
+                    <li><span>Battery</span> 4,685 mAh</li>
+                    <li><span>OS</span> iOS 26</li>
+                    <li><span>Condition</span> UK Used</li>
+                  </ul>
+                  <div class="card-footer">
+                    <div class="card-price">₦1.1M</div>
+                    <button class="specs-btn" onclick="flipCard(this)">
+                      ← Back
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="product-card featured reveal">
+            <div class="card-inner">
+              <div class="card-front">
+                <div class="card-img-wrap">
+                  <img
+                    src="https://i.pinimg.com/736x/e0/c9/3c/e0c93c8622b6c0d95f7d08d004517f61.jpg"
+                    alt="iPhone 16 Pro"
+                    onerror="this.style.opacity = '0'"
+                  />
+                </div>
+                <div class="card-body">
+                  <div class="card-tag">Phone · UK Used</div>
+                  <div class="card-name">iPhone 16 Pro</div>
+                  <div class="card-condition">A18 Bionic · 8GB RAM · 120Hz</div>
+                  <div class="card-footer">
+                    <div class="card-price">₦1.12M</div>
+                    <div style="display: flex">
+                      <button class="specs-btn" onclick="flipCard(this)">
+                        Specs
+                      </button>
+                      <button class="card-btn">Add to Cart</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-back">
+                <div class="card-body">
+                  <div class="card-tag">Full Specs</div>
+                  <div class="card-name">viPhone 16 Pro</div>
+                  <ul class="specs-list">
+                    <li><span>Chip</span>Snapdragon 8 Elite</li>
+                    <li><span>RAM</span> 16GB</li>
+                    <li><span>Storage</span> 256GB / 512GB / 1TB</li>
+                    <li><span>Display</span> 6.8" Super Retina XDR</li>
+                    <li><span>Camera</span> 48MP Triple System</li>
+                    <li><span>Battery</span> 4,685 mAh</li>
+                    <li><span>OS</span> iOS 26</li>
+                    <li><span>Condition</span> UK Used</li>
+                  </ul>
+                  <div class="card-footer">
+                    <div class="card-price">₦1.12M</div>
+                    <button class="specs-btn" onclick="flipCard(this)">
+                      ← Back
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div class="product-card featured reveal">
+            <div class="card-inner">
+              <div class="card-front">
+                <div class="card-img-wrap">
+                  <img
+                    src="https://i.pinimg.com/1200x/b7/4f/a4/b74fa4bf86acd729116eaaa784d88f13.jpg"
+                    alt="MacBook Pro M3"
+                    onerror="this.style.opacity = '0'"
+                  />
+                </div>
+                <div class="card-body">
+                  <div class="card-tag">Laptop · UK Used</div>
+                  <div class="card-name">MacBook Pro M3</div>
+                  <div class="card-condition">
+                    Apple M3 · 16–36GB · Retina XDR
+                  </div>
+                  <div class="card-footer">
+                    <div class="card-price">₦2.0M</div>
+                    <div style="display: flex">
+                      <button class="specs-btn" onclick="flipCard(this)">
+                        Specs
+                      </button>
+                      <button class="card-btn">Add to Cart</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-back">
+                <div class="card-body">
+                  <div class="card-tag">Full Specs</div>
+                  <div class="card-name">MacBook Pro M3</div>
+                  <ul class="specs-list">
+                    <li><span>Chip</span>Snapdragon 8 Elite</li>
+                    <li><span>RAM</span> 16GB</li>
+                    <li><span>Storage</span> 256GB / 512GB / 1TB</li>
+                    <li><span>Display</span> 6.8" Super Retina XDR</li>
+                    <li><span>Camera</span> 48MP Triple System</li>
+                    <li><span>Battery</span> 4,685 mAh</li>
+                    <li><span>OS</span> iOS 26</li>
+                    <li><span>Condition</span> UK Used</li>
+                  </ul>
+                  <div class="card-footer">
+                    <div class="card-price">₦2.0M</div>
+                    <button class="specs-btn" onclick="flipCard(this)">
+                      ← Back
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── CATEGORIES ─────────────────────────── -->
+      <section class="categories-section">
+        <div class="categories-header reveal">
+          <div class="section-label">Browse by Type</div>
+          <h2 class="cat-title">
+            SHOP BY<br />
+            <em>category</em>
+          </h2>
+        </div>
+
+        <div class="cat-grid">
+          <a class="cat-card phones reveal" href="#">
+            <div class="cat-inner">
+              <div class="cat-num">01 / 02</div>
+              <div class="cat-name">PHONES</div>
+              <div class="cat-sub">iPhones · Samsung · Tecno · Foldables</div>
+              <div class="cat-link">Explore Phones →</div>
+            </div>
+          </a>
+          <a class="cat-card laptops reveal reveal-delay-1" href="#">
+            <div class="cat-inner">
+              <div class="cat-num">02 / 02</div>
+              <div class="cat-name">LAPTOPS</div>
+              <div class="cat-sub">
+                MacBook · Dell · HP · 2-in-1 Convertibles
+              </div>
+              <div class="cat-link">Explore Laptops →</div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- ── CTA BANNER ─────────────────────────── -->
+      <section class="cta-section">
+        <div class="cta-left reveal">
+          <div class="cta-eyebrow">Ready to upgrade?</div>
+          <h2 class="cta-title">LET'S FIND<br />YOUR DEVICE</h2>
+          <p class="cta-sub">
+            Message us on WhatsApp or visit us at Computer Village, Ikeja. We
+            offer discount, Promos and <strong> HOT DEALS</strong>.
+          </p>
+        </div>
+        <div class="cta-right reveal reveal-delay-2">
+          <a
+            class="whatsapp-btn"
+            href="https://wa.me/2349128926480"
+            target="_blank"
+          >
+            <span>💬 Chat on WhatsApp</span>
+          </a>
+          <a
+            class="visit-btn"
+            href="https://maps.app.goo.gl/JKEV4BfTFNFB3Smd6"
+            target="_blank"
+          >
+            📍 Visit Our Store
+          </a>
+        </div>
+      </section>
+
+      <!-- ── WHY DEKINGS ────────────────────────── -->
+      <section class="why-section" id="about">
+        <div class="why-left reveal">
+          <div class="section-label">Who We Are</div>
+          <h2 class="why-title">
+            YOUR TRUSTED<br />
+            GADGET<br />
+            <em>partner</em>
+          </h2>
+          <p class="why-desc">
+            Dekings Gadgets is a Ondo-based tech store built on one promise —
+            get you the best device at the fairest price. From students to
+            professionals, we've got the right gadget for every budget. We offer
+            discounts, Promos and HOT DEALS .Payment on delivery.
+          </p>
+          <a
+            class="location-chip"
+            href="https://maps.google.com/?q=Computer+Village,+Ikeja,+Lagos"
+            target="_blank"
+          >
+            <span class="pin">📍</span>
+            Oja oba, Union Bank beside first bank Akure, Ondo
+          </a>
+        </div>
+
+        <div class="why-right">
+          <div class="pillar reveal">
+            <span class="pillar-icon">✦</span>
+            <div class="pillar-title">VERIFIED STOCK</div>
+            <div class="pillar-desc">
+              Every device is quality-checked before it reaches you. What you
+              see is what you get.
+            </div>
+          </div>
+          <div class="pillar reveal reveal-delay-1">
+            <span class="pillar-icon">🚚</span>
+            <div class="pillar-title">FREE DELIVERY</div>
+            <div class="pillar-desc">
+              Free delivery anywhere in Lagos. Pay only when it's in your hands.
+            </div>
+          </div>
+          <div class="pillar reveal reveal-delay-2">
+            <span class="pillar-icon">💬</span>
+            <div class="pillar-title">Monday-Saturday</div>
+            <div class="pillar-desc">
+              Got questions? We're always available on WhatsApp to help you
+              choose.
+            </div>
+          </div>
+          <div class="pillar reveal reveal-delay-3">
+            <span class="pillar-icon">🌍</span>
+            <div class="pillar-title">WORLDWIDE SHIP</div>
+            <div class="pillar-desc">
+              Outside Ondo? We ship internationally. Reach us and we'll sort the
+              logistics.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <script src="Home.js"></script>
+    </section>
+  </body>
+</html>

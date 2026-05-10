@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Typewriter Animation</title>
+    <style>
+      body {
+        margin: 0;
+        background: #06060e;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        font-family: monospace;
+      }
+
+      .typewriter {
+        border-right: 3px solid #00d4ff;
+        white-space: nowrap;
+        overflow: hidden;
+        width: 0;
+        animation:
+          typing 2.5s steps(10) infinite alternate,
+          blink 0.7s step-end infinite;
+      }
+
+      @keyframes typing {
+        to {
+          width: 9.5ch;
+        }
+      }
+      @keyframes blink {
+        50% {
+          border-color: transparent;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="typewriter">De<span>Kings</span></div>
+
+    <div class="product-card featured reveal">
+      <div class="card-inner">
+        <div class="card-front">
+          <div class="card-img-wrap">
+            <img
+              src="https://i.pinimg.com/1200x/b7/4f/a4/b74fa4bf86acd729116eaaa784d88f13.jpg"
+              alt="MacBook Pro M3"
+              onerror="this.style.opacity = '0'"
+            />
+          </div>
+          <div class="card-body">
+            <div class="card-tag">Laptop · UK Used</div>
+            <div class="card-name">MacBook Pro M3</div>
+            <div class="card-condition">Apple M3 · 16–36GB · Retina XDR</div>
+            <div class="card-footer">
+              <div class="card-price">₦2.0M</div>
+              <div style="display: flex">
+                <button class="specs-btn" onclick="flipCard(this)">
+                  Specs
+                </button>
+                <button class="card-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-back">
+          <div class="card-body">
+            <div class="card-tag">Full Specs</div>
+            <div class="card-name">MacBook Pro M3</div>
+            <ul class="specs-list">
+              <li><span>Chip</span>Snapdragon 8 Elite</li>
+              <li><span>RAM</span> 16GB</li>
+              <li><span>Storage</span> 256GB / 512GB / 1TB</li>
+              <li><span>Display</span> 6.8" Super Retina XDR</li>
+              <li><span>Camera</span> 48MP Triple System</li>
+              <li><span>Battery</span> 4,685 mAh</li>
+              <li><span>OS</span> iOS 26</li>
+              <li><span>Condition</span> UK Used</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">₦2.0M</div>
+              <button class="specs-btn" onclick="flipCard(this)">← Back</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
